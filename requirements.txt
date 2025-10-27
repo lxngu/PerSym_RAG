@@ -1,0 +1,9 @@
+nano_vectordb==0.0.4.3
+numpy==2
+decord==0.6.0
+openai
+torch==2.1.2
+torchvision==0.16.2
+transformers==4.40.2
+jsonlines
+aiosqlite
